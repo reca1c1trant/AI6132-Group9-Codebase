@@ -1,0 +1,3 @@
+[submodule "InsTaG"]
+	path = InsTaG
+	url = https://github.com/ykh2022/InsTaG.git
